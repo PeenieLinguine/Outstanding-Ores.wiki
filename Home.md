@@ -7,7 +7,7 @@ This is a Minecraft mod that adds several new materials to the game. Each tool a
 
 ### Main Categories:
 
-* Blocks
+* [Blocks](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Blocks)
 * Boss Drops
 * Food
 * Minerals
