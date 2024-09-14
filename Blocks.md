@@ -52,22 +52,30 @@
 * Jump Factor: 1
 * Speed Factor: 1.2
 
-# Fused Graphite 
+# Fused Graphite ![](https://i.imgur.com/oD53PkV.png)
 
 * Slipperiness: 0.6
 * Jump Factor: 2.5
 * Speed Factor: 1.32
 
-# Glowing Graphite 
+![](https://i.imgur.com/LoKv6rb.png)
 
-# Raw Block of Arsenic 
+# Glowing Graphite ![](https://i.imgur.com/HdzFTiM.png)
 
-# Raw Block of Graphite 
+![](https://i.imgur.com/KYWdQTG.png)
 
-# Raw Block of Tantalum 
+# Raw Block of Arsenic ![](https://i.imgur.com/NCBzhUB.png)
 
-# Raw Block of Tungsten 
+# Raw Block of Graphite ![](https://i.imgur.com/Sr4vxDH.png)
 
-# Reinforced Talc 
+# Raw Block of Tantalum ![](https://i.imgur.com/X4HQfTT.png)
 
-# Talc 
+# Raw Block of Tungsten ![](https://i.imgur.com/UREDv0O.png)
+
+# Reinforced Talc ![](https://i.imgur.com/ZTf6ID1.png)
+
+![](https://i.imgur.com/0NlYlqh.png)
+
+# Talc ![](https://i.imgur.com/sDRp1uR.png)
+
+Found Anywhere underground in the Overworld from Y: 55 and below.
