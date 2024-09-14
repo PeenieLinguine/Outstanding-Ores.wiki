@@ -1,73 +1,73 @@
-# Block of Arsenic
+# Block of Arsenic ![](https://i.imgur.com/yWIADfR.png)
 
 * Slipperiness: 0.6
 * Jump Factor: 1.3
 * Speed Factor: 1.3
 
-# Block of Craftite
+# Block of Craftite ![](https://i.imgur.com/Ebyhses.png)
 
 * Slipperiness: 0.55
 * Jump Factor: 10
 * Speed Factor: 2.5
 
-# Block of Cubic Zirconia
+# Block of Cubic Zirconia ![](https://i.imgur.com/xiTmRUj.png)
 
 * Slipperiness: 0.3
 * Jump Factor: 1.4
 * Speed Factor: 1.07
 
-# Block of Graphite
+# Block of Graphite ![](https://i.imgur.com/p5LHTPl.png)
 
 * Slipperiness: 0.74
 * Jump Factor: 1
 * Speed Factor: 1.3
 
-# Block of Moissanite
+# Block of Moissanite ![](https://i.imgur.com/JdRZI6k.png)
 
 * Slipperiness: 1.2
 * Jump Factor: 1.4
 * Speed Factor: 1.14
 
-# Block of Onyx
+# Block of Onyx ![](https://i.imgur.com/JyRFvvp.png)
 
 * Slipperiness: 1.3
 * Jump Factor: 1.2
 * Speed Factor: 0.94
 
-# Block of Tantalum
+# Block of Tantalum ![](https://i.imgur.com/zt1pw2b.png)
 
 * Slipperiness: 0.5
 * Jump Factor: 1.67
 * Speed Factor: 1.01
 
-# Block of Tantalum Arsenide
+# Block of Tantalum Arsenide ![](https://i.imgur.com/SDg9baH.png)
 
 * Slipperiness: 0.6
 * Jump Factor: 2
 * Speed Factor: 0.5
 
-# Block of Tungsten
+# Block of Tungsten ![](https://i.imgur.com/Ro1T1aY.png)
 
 * Slipperiness: 0.87
 * Jump Factor: 1
 * Speed Factor: 1.2
 
-# Fused Graphite
+# Fused Graphite 
 
 * Slipperiness: 0.6
 * Jump Factor: 2.5
 * Speed Factor: 1.32
 
-# Glowing Graphite
+# Glowing Graphite 
 
-# Raw Block of Arsenic
+# Raw Block of Arsenic 
 
-# Raw Block of Graphite
+# Raw Block of Graphite 
 
-# Raw Block of Tantalum
+# Raw Block of Tantalum 
 
-# Raw Block of Tungsten
+# Raw Block of Tungsten 
 
-# Reinforced Talc
+# Reinforced Talc 
 
-# Talc
+# Talc 
