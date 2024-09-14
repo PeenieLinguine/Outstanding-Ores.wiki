@@ -7,6 +7,8 @@ This is a Minecraft mod that adds several new materials to the game. Each tool a
 
 ### Main Categories:
 
+***
+
 <details><summary>Blocks</summary>
 
 * Block of Arsenic
@@ -28,6 +30,9 @@ This is a Minecraft mod that adds several new materials to the game. Each tool a
 * Talc
 
 </details>
+
+***
+
 <details><summary>Boss Drops</summary>
 
 * Dragon Scale
