@@ -271,45 +271,63 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 ## Tantalum Arsenide Pickaxe
 
-* Explosive
+* **Explosive**
 * While destroying a block, hold Shift key to trigger.
 
 ## Tantalum Arsenide Sword
 
-* Explosive
+* **Explosive**
 * While Attacking a mob, hold Shift key to trigger.
  
 ## Tantalum Arsenide Axe
 
-* Explosive
+* **Explosive**
 * While Attacking a mob, hold Shift key to trigger.
  
 ## Tantalum Arsenide Shovel
 
-* Explosive
+* **Explosive**
 * While destroying a block, hold Shift key to trigger.
 
 ## Tantalum Arsenide Hoe
 
-* Explosive
+* **Explosive**
 * While destroying a block, hold Shift key to trigger.
 
 ## Tantalum Arsenide Armor Set
 
 * Gain EXTREME Blast Protection!!!
-* Also gain partial immunity to Explosive tools.
+* Also gain partial immunity to **Explosive** tools.
   * Armor still takes durability damage.
 
 # Tungsten
 
 ## Tungsten Pickaxe
 
+* Regeneration
+* Health Boost
+
 ## Tungsten Sword
- 
+
+* Regeneration
+* Health Boost
+
 ## Tungsten Axe
- 
+
+* Regeneration
+* Health Boost
+
 ## Tungsten Shovel
+
+* Regeneration
+* Health Boost
 
 ## Tungsten Hoe
 
+* Regeneration
+* Health Boost
+
 ## Tungsten Armor Set
+
+* Resistance
+* Strength
