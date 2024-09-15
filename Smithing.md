@@ -2,7 +2,7 @@
 
 ## Craftite Components
 
-### Base Craftite
+### Craftite Base
 
 * [Onyx](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#onyx-) + [Moissanite](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#moissanite-) + [Cubic Zirconia](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#cubic-zirconia-)
 
