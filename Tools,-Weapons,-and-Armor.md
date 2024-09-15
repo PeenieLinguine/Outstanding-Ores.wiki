@@ -181,57 +181,124 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 ## Moissanite Pickaxe
 
+* **Molten Rock:** As you dig up blocks you will gain more Haste up to Haste IV.
+  * When you lose cooldown your Haste will reset.
+
 ## Moissanite Sword
+
+* Gain Fire Aspect III While in main hand and off hand.
  
 ## Moissanite Axe
+
+* Gain Fire Aspect III While in main hand and off hand.
  
 ## Moissanite Shovel
 
+* Auto Smelting
+  * Smelts Clay and Sand
+
 ## Moissanite Hoe
 
+* **Toastification:** Harvesting Haybales bakes several Toasty goods!
+  * The Haybale Drops 10 Toasty Bread.
+
 ## Moissanite Armor Set
+
+* Fire Resistance
 
 # Onyx
 
 ## Onyx Pickaxe
 
+* **Block Consumption:** Whenever a block is destroyed gain Saturation.
+  * Full armor set is required to negate being **Fat**.
+  * **Fat** applies Mining Fatigue III to the Player.
+
 ## Onyx Sword
+
+* Lifesteal
+  * Grants the player Regeneration 10 for 2 ticks.
  
 ## Onyx Axe
 
+* Lifesteal
+  * Grants the player Regeneration 10 for 2 ticks.
+
 ## Onyx Shovel
+
+* **Block Consumption:** Whenever a block is destroyed gain Saturation.
+  * Full armor set is required to negate being **Fat**.
+  * **Fat** applies Mining Fatigue III to the Player.
 
 ## Onyx Hoe
 
+* **Block Consumption:** Whenever a block is destroyed gain Saturation.
+  * Full armor set is required to negate being **Fat**.
+  * **Fat** applies Mining Fatigue III to the Player.
+
 ## Onyx Armor Set
+
+* You are immune to: Darkness, Nausea, Weakness, Mining Fatigue, and Blindness.
 
 # Tantalum
 
 ## Tantalum Pickaxe
 
+*  Gain Mending while in main hand and off hand.
+
 ## Tantalum Sword
+
+*  Gain Mending while in main hand and off hand.
  
 ## Tantalum Axe
+
+*  Gain Mending while in main hand and off hand.
  
 ## Tantalum Shovel
 
+*  Gain Mending while in main hand and off hand.
+
 ## Tantalum Hoe
 
+*  Gain Mending while in main hand and off hand.
+
 ## Tantalum Armor Set
+
+* Mending
+  * To remove mending, simply equip the armor piece that has mending while not wearing the full set.
 
 # Tantalum Arsenide
 
 ## Tantalum Arsenide Pickaxe
 
+* Explosive
+* While destroying a block, hold Shift key to trigger.
+
 ## Tantalum Arsenide Sword
+
+* Explosive
+* While Attacking a mob, hold Shift key to trigger.
  
 ## Tantalum Arsenide Axe
+
+* Explosive
+* While Attacking a mob, hold Shift key to trigger.
  
 ## Tantalum Arsenide Shovel
 
+* Explosive
+* While destroying a block, hold Shift key to trigger.
+
 ## Tantalum Arsenide Hoe
 
+* Explosive
+* While destroying a block, hold Shift key to trigger.
+
 ## Tantalum Arsenide Armor Set
+
+* Gain EXTREME Blast Protection!!!
+* Also gain partial immunity to Explosive tools.
+  * Armor still takes durability damage.
 
 # Tungsten
 
