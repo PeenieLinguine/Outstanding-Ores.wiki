@@ -10,10 +10,14 @@
 
 * Used for the crafting of Arsenic tools.
 
+![](https://i.imgur.com/WTeBvjR.png)
+
 # Talc rod
 
 * Used for the crafting of Tantalum tools.
 
-# [Wither Spine Fragment](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Boss-Drops#wither-spine-fragment-)
+![](https://i.imgur.com/VFB99Sm.png)
+
+# Wither Spine Fragment
 
 * Used for the crafting of Cubic Zirconia tools
