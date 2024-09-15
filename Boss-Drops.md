@@ -8,7 +8,7 @@
 
 # Warden Rib Piece ![](https://i.imgur.com/8QqfQ8T.png)
 
-Obtained After eating the Warden Rib, which drops from the Warden.
+Obtained After eating the [Warden Rib](https://i.imgur.com/XilWbXc.png), which drops from the Warden.
 
 # Wither Spine Fragment ![](https://i.imgur.com/xHRbRzf.png)
 
