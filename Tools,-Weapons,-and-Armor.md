@@ -1,24 +1,24 @@
 # Arsenic
 
-## Arsenic Pickaxe
+## Arsenic Pickaxe ![](https://i.imgur.com/dWzhoMA.png)
 
 * Chance for XP to drop when a block is harvested
 * CAUTION: Self applies Poison and Wither.
 
-## Arsenic Sword
+## Arsenic Sword ![](https://i.imgur.com/lNxbJnq.png)
 
 * Applies Poison and Wither to enemies for a short duration
 
-## Arsenic Axe
+## Arsenic Axe ![](https://i.imgur.com/rLza35M.png)
 
 * Applies Poison and Wither to enemies for a short duration
 
-## Arsenic Shovel
+## Arsenic Shovel ![](https://i.imgur.com/TiopWgO.png)
 
 * Chance for XP to drop when a block is harvested
 * CAUTION: Self applies Poison and Wither.
 
-## Arsenic Hoe
+## Arsenic Hoe ![](https://i.imgur.com/iS1bXSR.png)
 
 * Chance for XP to drop when a block is harvested
 * CAUTION: Self applies Poison and Wither.
@@ -29,21 +29,21 @@
 
 # Craftite
 
-## Craftite Pickaxe
+## Craftite Pickaxe ![](https://i.imgur.com/aaE3fck.png)
 
 * **DigDug:** While holding Shift, dig out a 3x3x3 area around the initial block.
 
-## Craftite Sword
+## Craftite Sword ![](https://i.imgur.com/HTDjk9C.png)
 
 * **Fiery Judgement:** On Right Click, After a short charge, launch 3 waves of Fiery arrows.
   * 8 second cooldown
 
-## Craftite Axe
+## Craftite Axe ![](https://i.imgur.com/y9qvi4l.png)
 
 * **Skywards Strike:** On Right Click, after a short charge, you gain extreme Resistance and are launched into the air 3 separate times. When you land, the ground Explodes beneath you. After each iteration, you are launched higher and your Explosions increase in Magnitude.
   * 15 second cooldown
 
-## Craftite Shovel
+## Craftite Shovel ![](https://i.imgur.com/eK1BdEf.png)
 
 * **X Marks Every Spot:** After digging up Sand there is a chance to discover Treasure.
   * Gunpowder: 9.6%
@@ -57,7 +57,7 @@
   * Enchanted Book 0.04%
   * Craftite 0.0002%
 
-## Craftite Hoe
+## Craftite Hoe ![](https://i.imgur.com/PmzIL57.png)
 
 * **Till The Land:** Till out a 3x3 area.
 
@@ -94,33 +94,33 @@
 
 # Cubic Zirconia
 
-## Cubic Zirconia Pickaxe
+## Cubic Zirconia Pickaxe ![](https://i.imgur.com/MgXvjbU.png)
 
 * All effects only apply Underwater.
 * While in hand gain Water Breathing.
 * While full armor set equipped gain Aqua Affinity V.
 
-## Cubic Zirconia Sword
+## Cubic Zirconia Sword ![](https://i.imgur.com/Ry6g1fy.png)
 
 * All effects only apply Underwater.
 * While in hand gain Water Breathing.
 * Resistance III
 * Strength III
 
-## Cubic Zirconia Axe
+## Cubic Zirconia Axe ![](https://i.imgur.com/AU3WXZN.png)
 
 * All effects only apply Underwater.
 * While in hand gain Water Breathing.
 * Resistance III
 * Strength III
 
-## Cubic Zirconia Shovel
+## Cubic Zirconia Shovel ![](https://i.imgur.com/ZwRRz4O.png)
 
 * All effects only apply Underwater.
 * While in hand gain Water Breathing.
 * While full armor set equipped gain Aqua Affinity V.
 
-## Cubic Zirconia Hoe
+## Cubic Zirconia Hoe ![](https://i.imgur.com/iF4wLxl.png)
 
 * All effects only apply Underwater.
 * While in hand gain Water Breathing.
@@ -140,14 +140,14 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 # Graphite
 
-## Graphite Pickaxe
+## Graphite Pickaxe ![](https://i.imgur.com/MC6lrqm.png)
 
 * **Efficient Wear:** Gain Efficiency when the tool is below a certain level of Durability.
   * Efficiency I: 75%
   * Efficiency II: 50%
   * Efficiency III: 25%
 
-## Graphite Sword
+## Graphite Sword ![](https://i.imgur.com/mhbUzW3.png)
 
 * **An Artist's Outline:** Enemies you attack Glow for 5 minutes.
 * **Sharpened Wear:** Gain Sharpness when the tool is below a certain level of Durability.
@@ -155,7 +155,7 @@ While Underwater gain Dolphins Grace and Night Vision.
   * Sharpness II: 50%
   * Sharpness III: 25%
 
-## Graphite Axe
+## Graphite Axe ![](https://i.imgur.com/8huauRm.png)
 
 * **An Artist's Outline:** Enemies you attack Glow for 5 minutes.
 * **Sharpened Wear:** Gain Sharpness when the tool is below a certain level of Durability.
@@ -163,14 +163,14 @@ While Underwater gain Dolphins Grace and Night Vision.
   * Sharpness II: 50%
   * Sharpness III: 25%
 
-## Graphite Shovel
+## Graphite Shovel ![](https://i.imgur.com/OGbf71c.png)
 
 * **Efficient Wear:** Gain Efficiency when the tool is below a certain level of Durability.
   * Efficiency I: 75%
   * Efficiency II: 50%
   * Efficiency III: 25%
 
-## Graphite Hoe
+## Graphite Hoe ![](https://i.imgur.com/v4pSMzu.png)
 
 * **Efficient Wear:** Gain Efficiency when the tool is below a certain level of Durability.
   * Efficiency I: 75%
@@ -179,25 +179,25 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 # Moissanite
 
-## Moissanite Pickaxe
+## Moissanite Pickaxe ![](https://i.imgur.com/wxlY1Kq.png)
 
 * **Molten Rock:** As you dig up blocks you will gain more Haste up to Haste IV.
   * When you lose cooldown your Haste will reset.
 
-## Moissanite Sword
+## Moissanite Sword ![](https://i.imgur.com/S9494SG.png)
 
 * Gain Fire Aspect III While in main hand and off hand.
  
-## Moissanite Axe
+## Moissanite Axe ![](https://i.imgur.com/Oq2kKuh.png)
 
 * Gain Fire Aspect III While in main hand and off hand.
  
-## Moissanite Shovel
+## Moissanite Shovel ![](https://i.imgur.com/c8G48PX.png)
 
 * Auto Smelting
   * Smelts Clay and Sand
 
-## Moissanite Hoe
+## Moissanite Hoe ![](https://i.imgur.com/ko8g6x1.png)
 
 * **Toastification:** Harvesting Haybales bakes several Toasty goods!
   * The Haybale Drops 10 Toasty Bread.
@@ -208,29 +208,29 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 # Onyx
 
-## Onyx Pickaxe
+## Onyx Pickaxe ![](https://i.imgur.com/zo9DoyC.png)
 
 * **Block Consumption:** Whenever a block is destroyed gain Saturation.
   * Full armor set is required to negate being **Fat**.
   * **Fat** applies Mining Fatigue III to the Player.
 
-## Onyx Sword
+## Onyx Sword ![](https://i.imgur.com/yA4Gix4.png)
 
 * Lifesteal
   * Grants the player Regeneration 10 for 2 ticks.
  
-## Onyx Axe
+## Onyx Axe ![](https://i.imgur.com/e8F1HOk.png)
 
 * Lifesteal
   * Grants the player Regeneration 10 for 2 ticks.
 
-## Onyx Shovel
+## Onyx Shovel ![](https://i.imgur.com/dd4m7OW.png)
 
 * **Block Consumption:** Whenever a block is destroyed gain Saturation.
   * Full armor set is required to negate being **Fat**.
   * **Fat** applies Mining Fatigue III to the Player.
 
-## Onyx Hoe
+## Onyx Hoe ![](https://i.imgur.com/hFy9iWR.png)
 
 * **Block Consumption:** Whenever a block is destroyed gain Saturation.
   * Full armor set is required to negate being **Fat**.
@@ -242,23 +242,23 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 # Tantalum
 
-## Tantalum Pickaxe
+## Tantalum Pickaxe ![](https://i.imgur.com/kHF5VeM.png)
 
 *  Gain Mending while in main hand and off hand.
 
-## Tantalum Sword
-
-*  Gain Mending while in main hand and off hand.
- 
-## Tantalum Axe
+## Tantalum Sword ![](https://i.imgur.com/a3jk8M4.png)
 
 *  Gain Mending while in main hand and off hand.
  
-## Tantalum Shovel
+## Tantalum Axe ![](https://i.imgur.com/NFAcjK7.png)
+
+*  Gain Mending while in main hand and off hand.
+ 
+## Tantalum Shovel ![](https://i.imgur.com/C0T63Cb.png)
 
 *  Gain Mending while in main hand and off hand.
 
-## Tantalum Hoe
+## Tantalum Hoe ![](https://i.imgur.com/eaS9NR0.png)
 
 *  Gain Mending while in main hand and off hand.
 
@@ -269,27 +269,27 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 # Tantalum Arsenide
 
-## Tantalum Arsenide Pickaxe
+## Tantalum Arsenide Pickaxe ![](https://i.imgur.com/hAdHqYI.png)
 
 * **Explosive**
 * While destroying a block, hold Shift key to trigger.
 
-## Tantalum Arsenide Sword
+## Tantalum Arsenide Sword ![](https://i.imgur.com/BQrYvDq.png)
 
 * **Explosive**
 * While Attacking a mob, hold Shift key to trigger.
  
-## Tantalum Arsenide Axe
+## Tantalum Arsenide Axe ![](https://i.imgur.com/fw4LhC9.png)
 
 * **Explosive**
 * While Attacking a mob, hold Shift key to trigger.
  
-## Tantalum Arsenide Shovel
+## Tantalum Arsenide Shovel ![](https://i.imgur.com/gp6sKms.png)
 
 * **Explosive**
 * While destroying a block, hold Shift key to trigger.
 
-## Tantalum Arsenide Hoe
+## Tantalum Arsenide Hoe ![](https://i.imgur.com/eOll1nR.png)
 
 * **Explosive**
 * While destroying a block, hold Shift key to trigger.
@@ -302,27 +302,27 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 # Tungsten
 
-## Tungsten Pickaxe
+## Tungsten Pickaxe ![](https://i.imgur.com/hajjJ11.png)
 
 * Regeneration
 * Health Boost
 
-## Tungsten Sword
+## Tungsten Sword ![](https://i.imgur.com/JCPYHOn.png)
 
 * Regeneration
 * Health Boost
 
-## Tungsten Axe
+## Tungsten Axe ![](https://i.imgur.com/ngm3wM4.png)
 
 * Regeneration
 * Health Boost
 
-## Tungsten Shovel
+## Tungsten Shovel ![](https://i.imgur.com/2A5A0LA.png)
 
 * Regeneration
 * Health Boost
 
-## Tungsten Hoe
+## Tungsten Hoe ![](https://i.imgur.com/tG1y33Z.png)
 
 * Regeneration
 * Health Boost
