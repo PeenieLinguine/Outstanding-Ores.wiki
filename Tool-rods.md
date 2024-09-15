@@ -1,6 +1,6 @@
 # Echo Shard (Vanilla)
 
-* Used for the crafting of both [Onyx](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Tools,-Weapons,-and-Armor#onyx) and ![Tantalum Arsenide](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Tools,-Weapons,-and-Armor#tantalum-arsenide) tools.
+* Used for the crafting of both [Onyx](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Tools,-Weapons,-and-Armor#onyx) and [Tantalum Arsenide](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Tools,-Weapons,-and-Armor#tantalum-arsenide) tools.
 
 # End Rod (Vanilla)
 
