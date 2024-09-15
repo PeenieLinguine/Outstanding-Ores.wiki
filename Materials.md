@@ -29,7 +29,7 @@
 ### Tantalum Arsenide Ingot ![](https://i.imgur.com/6Ed7PIO.png)
 
 * This **Explosive** Alloy is the combination of [Tantalum](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials/_edit#tantalum-ingot-) and [Arsenic](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials/_edit#arsenic-ingot-).
-* See recipe [here](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Smithing#tantalum-arsenide-smithing).
+* See recipe [Here](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Smithing#tantalum-arsenide-smithing).
 
 ### Tungsten Ingot ![](https://i.imgur.com/hWp9YOJ.png)
 
@@ -77,14 +77,27 @@
 
 ### Craftite ![](https://i.imgur.com/PyI0aNT.png)
 
+* This special material has properties beyond human comprehension. It is the combination of both mineral and spirit which pertains to reality itself. Not much is known about this material, research is still being done...
+* See recipe line [Here](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Smithing#tantalum-arsenide-smithing).
+
 ### Talc Shard ![](https://i.imgur.com/XgTpt8U.png)
+
+* This crystal is nothing too special, but when combined with [Tungsten](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#tungsten-ingot-) it becomes EXTREMELY durable ([Reinforced Talc](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Blocks#reinforced-talc-)). [Talc](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Blocks#talc-) in a Stonecutter sounds like a great idea, you should try it
 
 # Raw
 
 ### Raw Arsenic ![](https://i.imgur.com/vIqNcSM.png)
 
+The raw form of [Arsenic](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#arsenic-ingot-)
+
 ### Raw Graphite ![](https://i.imgur.com/euOmnbf.png)
+
+The raw form of [Graphite](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#graphite-ingot-)
 
 ### Raw Tantalum ![](https://i.imgur.com/vGhfgfb.png)
 
+The raw form of [Tantalum](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#tantalum-ingot-)
+
 ### Raw Tungsten ![](https://i.imgur.com/hexuuDZ.png)
+
+The raw form of [Tungsten](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#tungsten-ingot-)
