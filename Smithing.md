@@ -16,7 +16,7 @@
 
 ### Craftite
 
-* [Warden Rib Piece](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Boss-Drops#warden-rib-piece-) + Craftite Base + Craftite Binding
+* [Warden Rib Piece](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Boss-Drops#warden-rib-piece-) + [Craftite Base](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Smithing#craftite-base) + [Craftite Binding](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Smithing#craftite-binding)
 
 ![](https://i.imgur.com/6iCFkLZ.png)
 
@@ -38,6 +38,6 @@
 
 # Tantalum Arsenide Smithing
 
-Tantalum + Reinforced Talc + Arsenic
+[Tantalum](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#tantalum-ingot-) + [Reinforced Talc](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Blocks#reinforced-talc-) + [Arsenic](https://github.com/PeenieLinguine/Outstanding-Ores/wiki/Materials#arsenic-ingot-)
 
 ![](https://i.imgur.com/RsUtK2x.png)
