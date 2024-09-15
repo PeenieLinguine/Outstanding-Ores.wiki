@@ -56,40 +56,40 @@
 
 ## Graphite Pickaxe
 
-### **Efficient Wear:** Gain Efficiency when the tool is below a certain level of Durability.
-* Efficiency I: 75%
-* Efficiency II: 50%
-* Efficiency III: 25%
+* **Efficient Wear:** Gain Efficiency when the tool is below a certain level of Durability.
+  * Efficiency I: 75%
+  * Efficiency II: 50%
+  * Efficiency III: 25%
 
 ## Graphite Sword
 
-### **An Artist's Outline:** Enemies you attack Glow for 5 minutes.
-### **Sharpened Wear:** Gain Sharpness when the tool is below a certain level of Durability.
-* Sharpness I: 75%
-* Sharpness II: 50%
-* Sharpness III: 25%
+* **An Artist's Outline:** Enemies you attack Glow for 5 minutes.
+* **Sharpened Wear:** Gain Sharpness when the tool is below a certain level of Durability.
+  * Sharpness I: 75%
+  * Sharpness II: 50%
+  * Sharpness III: 25%
 
 ## Graphite Axe
 
-### **An Artist's Outline:** Enemies you attack Glow for 5 minutes.
-### **Sharpened Wear:** Gain Sharpness when the tool is below a certain level of Durability.
-* Sharpness I: 75%
-* Sharpness II: 50%
-* Sharpness III: 25%
+* **An Artist's Outline:** Enemies you attack Glow for 5 minutes.
+* **Sharpened Wear:** Gain Sharpness when the tool is below a certain level of Durability.
+  * Sharpness I: 75%
+  * Sharpness II: 50%
+  * Sharpness III: 25%
 
 ## Graphite Shovel
 
-### **Efficient Wear:** Gain Efficiency when the tool is below a certain level of Durability.
-* Efficiency I: 75%
-* Efficiency II: 50%
-* Efficiency III: 25%
+* **Efficient Wear:** Gain Efficiency when the tool is below a certain level of Durability.
+  * Efficiency I: 75%
+  * Efficiency II: 50%
+  * Efficiency III: 25%
 
 ## Graphite Hoe
 
-### **Efficient Wear:** Gain Efficiency when the tool is below a certain level of Durability.
-* Efficiency I: 75%
-* Efficiency II: 50%
-* Efficiency III: 25%
+* **Efficient Wear:** Gain Efficiency when the tool is below a certain level of Durability.
+  * Efficiency I: 75%
+  * Efficiency II: 50%
+  * Efficiency III: 25%
 
 # Moissanite
 
