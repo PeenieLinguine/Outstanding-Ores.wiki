@@ -27,6 +27,8 @@
 
 * Immunity to Poison and Wither.
 
+![](https://i.imgur.com/D9bgFdz.png)
+
 # Craftite
 
 ## Craftite Pickaxe ![](https://i.imgur.com/aaE3fck.png)
@@ -92,6 +94,8 @@
 
 * Depth Strider V
 
+![](https://i.imgur.com/3hAexUT.png)
+
 # Cubic Zirconia
 
 ## Cubic Zirconia Pickaxe ![](https://i.imgur.com/MgXvjbU.png)
@@ -137,6 +141,8 @@ While Underwater gain Dolphins Grace and Night Vision.
 ### Cubic Zirconia Boots
 
 * Depth Strider V
+
+![](https://i.imgur.com/lK0eY9t.png)
 
 # Graphite
 
@@ -206,6 +212,8 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 * Fire Resistance
 
+![](https://i.imgur.com/kBKCUXo.png)
+
 # Onyx
 
 ## Onyx Pickaxe ![](https://i.imgur.com/zo9DoyC.png)
@@ -240,6 +248,8 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 * You are immune to: Darkness, Nausea, Weakness, Mining Fatigue, and Blindness.
 
+![](https://i.imgur.com/toVItTC.png)
+
 # Tantalum
 
 ## Tantalum Pickaxe ![](https://i.imgur.com/kHF5VeM.png)
@@ -266,6 +276,8 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 * Mending
   * To remove mending, simply equip the armor piece that has mending while not wearing the full set.
+
+![](https://i.imgur.com/xFM95zj.png)
 
 # Tantalum Arsenide
 
@@ -300,6 +312,8 @@ While Underwater gain Dolphins Grace and Night Vision.
 * Also gain partial immunity to **Explosive** tools.
   * Armor still takes durability damage.
 
+![](https://i.imgur.com/Jj9MQkw.png)
+
 # Tungsten
 
 ## Tungsten Pickaxe ![](https://i.imgur.com/hajjJ11.png)
@@ -331,3 +345,5 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 * Resistance
 * Strength
+
+![](https://i.imgur.com/COCR4KQ.png)
