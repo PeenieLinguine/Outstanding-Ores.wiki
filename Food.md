@@ -14,5 +14,5 @@
 
 When eaten grants the player:
 * Regeneration II for 20 seconds
-* Health Boost 5 for 2 minutes 40 seconds
+* Health Boost V for 2 minutes 40 seconds
 * Night Vision for 6 minutes
