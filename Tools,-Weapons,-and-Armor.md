@@ -25,7 +25,7 @@
 
 ## Arsenic Armor Set
 
-Immunity to Poison and Wither.
+* Immunity to Poison and Wither.
 
 # Craftite
 
