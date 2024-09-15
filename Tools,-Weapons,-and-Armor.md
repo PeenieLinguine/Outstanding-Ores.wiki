@@ -2,55 +2,141 @@
 
 ## Arsenic Pickaxe
 
-
+* Chance for XP to drop when a block is harvested
+* CAUTION: Self applies Poison and Wither.
 
 ## Arsenic Sword
 
-
+* Applies Poison and Wither to enemies for a short duration
 
 ## Arsenic Axe
 
-
+* Applies Poison and Wither to enemies for a short duration
 
 ## Arsenic Shovel
 
-
+* Chance for XP to drop when a block is harvested
+* CAUTION: Self applies Poison and Wither.
 
 ## Arsenic Hoe
 
-
+* Chance for XP to drop when a block is harvested
+* CAUTION: Self applies Poison and Wither.
 
 ## Arsenic Armor Set
 
-
-
-# Cubic Zirconia
-
-## Cubic Zirconia Pickaxe
-
-## Cubic Zirconia Sword
- 
-## Cubic Zirconia Axe
- 
-## Cubic Zirconia Shovel
-
-## Cubic Zirconia Hoe
-
-## Cubic Zirconia Armor Set
+Immunity to Poison and Wither.
 
 # Craftite
 
 ## Craftite Pickaxe
 
+* **DigDug:** While holding Shift, dig out a 3x3x3 area around the initial block.
+
 ## Craftite Sword
- 
+
+* **Fiery Judgement:** On Right Click, After a short charge, launch 3 waves of Fiery arrows.
+  * 8 second cooldown
+
 ## Craftite Axe
- 
+
+* **Skywards Strike:** On Right Click, after a short charge, you gain extreme Resistance and are launched into the air 3 separate times. When you land, the ground Explodes beneath you. After each iteration, you are launched higher and your Explosions increase in Magnitude.
+  * 15 second cooldown
+
 ## Craftite Shovel
+
+* **X Marks Every Spot:** After digging up Sand there is a chance to discover Treasure.
+  * Gunpowder: 9.6%
+  * Iron: 4.8%
+  * Gold: 2.4%
+  * Emerald: 1.2%
+  * Diamond 0.64%
+  * Onyx 0.32%
+  * Moissanite 0.16%
+  * Cubic Zirconia 0.08%
+  * Enchanted Book 0.04%
+  * Craftite 0.0002%
 
 ## Craftite Hoe
 
+* **Till The Land:** Till out a 3x3 area.
+
 ## Craftite Armor Set
+
+* Water:
+  * Water Breathing
+  * Dolphins Grace V
+* Fire:
+  * Fire Resistance
+  * No Fall Damage
+* Earth:
+  * Strength III
+  * Resistance V
+* Air:
+  * Super Speed
+  * Super Jump
+
+### Craftite Helmet:
+
+* Projectile Protection V
+
+### Craftite Chestplate:
+
+* Thorns V
+
+### Craftite Leggings:
+
+* Soul Speed V
+
+### Craftite Boots:
+
+* Depth Strider V
+
+# Cubic Zirconia
+
+## Cubic Zirconia Pickaxe
+
+* All effects only apply Underwater.
+* While in hand gain Water Breathing.
+* While full armor set equipped gain Aqua Affinity V.
+
+## Cubic Zirconia Sword
+
+* All effects only apply Underwater.
+* While in hand gain Water Breathing.
+* Resistance III
+* Strength III
+
+## Cubic Zirconia Axe
+
+* All effects only apply Underwater.
+* While in hand gain Water Breathing.
+* Resistance III
+* Strength III
+
+## Cubic Zirconia Shovel
+
+* All effects only apply Underwater.
+* While in hand gain Water Breathing.
+* While full armor set equipped gain Aqua Affinity V.
+
+## Cubic Zirconia Hoe
+
+* All effects only apply Underwater.
+* While in hand gain Water Breathing.
+* While full armor set equipped gain Aqua Affinity V.
+
+## Cubic Zirconia Armor Set
+
+While Underwater gain Dolphins Grace and Night Vision.
+
+### Cubic Zirconia Helmet
+
+* Respiration V
+
+### Cubic Zirconia Boots
+
+* Depth Strider V
 
 # Graphite
 
