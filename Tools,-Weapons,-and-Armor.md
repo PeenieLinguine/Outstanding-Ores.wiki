@@ -318,32 +318,32 @@ While Underwater gain Dolphins Grace and Night Vision.
 
 ## Tungsten Pickaxe ![](https://i.imgur.com/hajjJ11.png)
 
-* Regeneration
-* Health Boost
+* Regeneration I
+* Speed Boost II
 
 ## Tungsten Sword ![](https://i.imgur.com/JCPYHOn.png)
 
-* Regeneration
-* Health Boost
+* Regeneration I
+* Speed Boost II
 
 ## Tungsten Axe ![](https://i.imgur.com/ngm3wM4.png)
 
-* Regeneration
-* Health Boost
+* Regeneration I
+* Speed Boost II
 
 ## Tungsten Shovel ![](https://i.imgur.com/2A5A0LA.png)
 
-* Regeneration
-* Health Boost
+* Regeneration I
+* Speed Boost II
 
 ## Tungsten Hoe ![](https://i.imgur.com/tG1y33Z.png)
 
-* Regeneration
-* Health Boost
+* Regeneration I
+* Speed Boost II
 
 ## Tungsten Armor Set
 
-* Resistance
-* Strength
+* Resistance II
+* Strength I
 
 ![](https://i.imgur.com/COCR4KQ.png)
